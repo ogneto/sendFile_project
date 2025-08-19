@@ -58,5 +58,3 @@ src/
     user.module.ts
     user.service.ts
 ```
-
-## Deployment
